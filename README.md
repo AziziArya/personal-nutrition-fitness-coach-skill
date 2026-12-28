@@ -1,4 +1,27 @@
-# Personal Nutrition & Fitness Coach — a Claude custom skill
+<div align="center">
+
+# 🥗 Personal Nutrition & Fitness Coach — a Claude skill
+
+**One coach instead of eighteen skills:** talk naturally about food, pantry, recipes, shopping, workouts and weekly reviews —
+the skill detects the intent, applies a teen-safety layer first and answers in one consistent coach voice.
+
+[![tests](https://github.com/AziziArya/personal-nutrition-fitness-coach-skill/actions/workflows/tests.yml/badge.svg)](https://github.com/AziziArya/personal-nutrition-fitness-coach-skill/actions/workflows/tests.yml)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-skill-D97757?logo=anthropic&logoColor=white)
+
+<img src="docs/social-preview.png" alt="Personal Nutrition & Fitness Coach — a Claude skill — overview" width="760">
+
+</div>
+
+## ✨ At a glance
+
+| | |
+|---|---|
+| **What** | a Claude custom skill that routes 18 nutrition/fitness sub-skills behind one coach |
+| **Safety** | teen-safety layer checked before every answer |
+| **Languages** | Persian by default for Persian messages, otherwise the user's language |
+| **Quality** | 62 script tests + 33 static checks |
 
 [English](#english) · [فارسی](#فارسی)
 
@@ -111,3 +134,7 @@ Cook MCP، منابع `cooklang://`، login در cook.md و امکانات پو�
 ### لایسنس
 فایل‌هایی که برای این ریپو نوشته شده‌اند: MIT (`LICENSE`). ۱۸ پوشه‌ی `personal-coach/skills/` آثار دیگران با شرایط خودشان هستند:
 **`THIRD_PARTY_NOTICES.md` را بخوان** (یکی از آن‌ها، `personal-trainer`، هیچ اطلاعات لایسنسی ندارد).
+
+---
+
+**Arya Azizi** — AI & ML engineer · [aryahub.ir](https://aryahub.ir) · [GitHub](https://github.com/AziziArya) — if this project is useful to you, a ⭐ helps others find it.
